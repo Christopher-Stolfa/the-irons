@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function SearchRuneProfilePage() {
   return (
     <main className="flex flex-1 flex-col items-center px-6 py-16">
-      <div className="flex w-full max-w-2xl flex-col gap-6">
+      <div className="flex w-full max-w-3xl flex-col gap-6">
         <Link
           href="/"
           className="text-sm text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-50"

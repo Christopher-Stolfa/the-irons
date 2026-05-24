@@ -40,7 +40,7 @@ export default async function ResourcePage({ params }: ResourcePageProps) {
   }
 
   return (
-    <main className="flex flex-1 flex-col items-center px-6 py-16">
+    <main className="flex flex-1 flex-col items-center justify-center px-6 py-16">
       <article className="flex w-full max-w-2xl flex-col gap-6">
         <Link
           href="/"

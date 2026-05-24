@@ -20,10 +20,8 @@ export const resources: Resource[] = [
     imageSrc:
       "https://cdn.discordapp.com/resource-channels/762221824103940096/3a8bfba209c79a9d9a92e9ddb7274591.png?size=128",
     imageAlt: "Rules",
-    body: [
-      "The rules of the server.",
-      "Please read through every rule carefully before participating in clan events. Breaking the rules may result in warnings, mutes, or bans depending on severity.",
-    ],
+    body: [],
+    href: "/resources/rules",
   },
   {
     slug: "staff-team",
@@ -66,6 +64,17 @@ export const resources: Resource[] = [
       "- This guide applies to raids ranging in sizes of 3-7 Players.",
       "Some images credit to WDR. (some images may have outdated gear that is no longer BIS, such as Blowpipe.)",
     ],
+  },
+  {
+    slug: "members",
+    title: "👥｜Members",
+    description:
+      "View all clan members of The Irons with their 3D character models.",
+    imageSrc:
+      "https://cdn.discordapp.com/resource-channels/1294360429111545977/a639158ece11179eff6cb77f96986724.png?size=128",
+    imageAlt: "Members",
+    body: [],
+    href: "/resources/members",
   },
   {
     slug: "search-runeprofile",

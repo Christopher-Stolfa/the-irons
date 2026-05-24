@@ -1,24 +1,37 @@
 import Link from "next/link";
 
-import { ResourceImage } from "@/components/atoms/ResourceImage";
-import { ResourceCardContent } from "@/components/molecules/ResourceCardContent";
 import type { Resource } from "@/data/resources";
 
 type ResourceCardProps = {
   resource: Resource;
 };
 
+const cardStyle: React.CSSProperties = {
+  backgroundImage: "url('/osrs-card-bg.gif')",
+  backgroundRepeat: "no-repeat",
+  backgroundPosition: "center",
+  backgroundSize: "contain",
+  width: 152,
+  height: 126,
+  display: "inline-flex",
+  flexDirection: "column",
+  alignItems: "center",
+  justifyContent: "center",
+  padding: 16,
+  textAlign: "center",
+  textDecoration: "none",
+};
+
 export function ResourceCard({ resource }: ResourceCardProps) {
   return (
     <Link
       href={resource.href ?? `/resources/${resource.slug}`}
-      className="flex items-center gap-4 rounded-lg border border-zinc-200 bg-white p-4 transition-colors hover:bg-zinc-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 dark:border-zinc-800 dark:bg-zinc-950 dark:hover:bg-zinc-900 dark:focus-visible:ring-zinc-100"
+      style={cardStyle}
+      className="hover:brightness-125 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
     >
-      <ResourceCardContent
-        title={resource.title}
-        description={resource.description}
-      />
-      <ResourceImage src={resource.imageSrc} alt={resource.imageAlt} />
+      <span className="text-xs font-bold text-white drop-shadow-[1px_1px_2px_rgba(0,0,0,0.9)]">
+        {resource.title}
+      </span>
     </Link>
   );
 }
